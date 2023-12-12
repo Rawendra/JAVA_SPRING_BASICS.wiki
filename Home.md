@@ -1,4 +1,4 @@
-Welcome to the JAVA_SPRING_BASICS wiki!
+Welcome to the JAVA STREAM EXAMPLES wiki!
 _______________
 Finding the count of employee numbers per department using java streams
 
