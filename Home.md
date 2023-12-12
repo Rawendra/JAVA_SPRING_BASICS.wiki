@@ -22,5 +22,8 @@ https://github.com/Rawendra/JAVA_SPRING_BASICS/wiki/Partitioning-and-Sorting-2
 
 _______________
 
+Double Sorting in List
+lets say i have a list of employees and I want to sort based on age and name, can you show an example
+https://github.com/Rawendra/JAVA_SPRING_BASICS/wiki/Double-Sorting
 
 
