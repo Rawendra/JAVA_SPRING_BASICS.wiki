@@ -1,0 +1,75 @@
+Welcome to the JAVA_SPRING_BASICS wiki!
+n the context of the Spring Framework in Java, "scope" refers to the lifecycle and visibility of a bean instance. Spring provides several bean scopes, each serving a different purpose. The most common scopes are:
+
+Singleton:
+
+In singleton scope, Spring container creates and manages only one instance of the bean.
+This single instance is shared by all clients (other beans and components) requesting the bean.
+It is the default scope for a Spring bean if no scope is explicitly specified.
+```java
+Copy code
+@Component
+@Scope("singleton")
+public class MySingletonBean {
+    // Class definition
+}
+```
+Prototype:
+
+In prototype scope, a new instance of the bean is created each time it is requested.
+This scope is useful when you want a new bean instance for each interaction or request.
+```java
+Copy code
+@Component
+@Scope("prototype")
+public class MyPrototypeBean {
+    // Class definition
+}
+```
+Request:
+
+In a web-based application, a new bean instance is created for each HTTP request.
+This scope is only valid in the context of a web-aware Spring ApplicationContext.
+```java
+Copy code
+@Component
+@Scope("request")
+public class MyRequestScopedBean {
+    // Class definition
+}
+```
+Session:
+
+Similar to request scope, but a new bean instance is created for each HTTP session.
+```java
+Copy code
+@Component
+@Scope("session")
+public class MySessionScopedBean {
+    // Class definition
+}
+```
+Global Session:
+
+Typically used in a Portlet-based environment, where the scope of the bean is tied to the global session.
+```java
+Copy code
+@Component
+@Scope("globalSession")
+public class MyGlobalSessionScopedBean {
+    // Class definition
+}
+
+```
+Application:
+
+A single bean instance is created for the entire lifetime of the application.
+```java
+Copy code
+@Component
+@Scope("application")
+public class MyApplicationScopedBean {
+    // Class definition
+}
+```
+Choosing the appropriate scope depends on the requirements of your application. For example, singleton scope is often used for stateless beans, while prototype scope is suitable for stateful beans. Request, session, and application scopes are typically used in web applications.
