@@ -14,6 +14,7 @@ I have a list of integers and I want to get list of Long from them, using java s
 _______________
 
 Partitioning and Sorting
+
 Lets say I have a list of employee and each employee has a department  as String and name as String attribute, If i want a employee from each department whose name alphabetically comes first
 https://github.com/Rawendra/JAVA_SPRING_BASICS/wiki/Partitioning-and-sorting
 
@@ -23,6 +24,7 @@ https://github.com/Rawendra/JAVA_SPRING_BASICS/wiki/Partitioning-and-Sorting-2
 _______________
 
 Double Sorting in List
+
 lets say i have a list of employees and I want to sort based on age and name, can you show an example
 https://github.com/Rawendra/JAVA_SPRING_BASICS/wiki/Double-Sorting
 
